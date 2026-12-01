@@ -375,7 +375,7 @@ export const CALENDAR = {
     "2026-12-02": { //Wednesday
     event: "",
     questions: [
-    { live: true, question: "Who leads the NFL in interceptions thrown?", choices: [] },
+    { live: true, question: "Who leads the NFL in interceptions thrown?", choices: ["Josh Allen", "Sam Darnold", "Daniel Jones", "Matthew Stafford"], answer: 2 },
     { question: "What year did the Rams relocate to Los Angeles?", choices: ["2011", "2020", "2016", "2012"], answer: 2 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Traequan Bonecastle", "Zak Zinter", "Malcontavious Pennywhistle", "Markson Hartfordshire"], answer: 1 },
     { question: "Which player caught the game-winning play in the \"Helmet Catch\"?", choices: ["Tony Romo", "Peyton Manning", "Jerome Bettis", "David Tyree"], answer: 3 },
