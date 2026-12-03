@@ -382,17 +382,7 @@ export const CALENDAR = {
     { question: "True or False: Patrick Mahomes has won 3 Super Bowls.", choices: ["True", "False"], answer: 0 },
     ],
   },
-    "2026-12-03": { //Thursday
-    event: "TNF",
-    questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    ],
-  },
-    "2026-12-04": { //Friday
+    "2026-12-03": { //Thursday 
     event: "",
     questions: [
     { question: "Which of these was an ACTUAL NFL player?", choices: ["DJ Glaze", "Zackson Thundergood", "Zecharion Fairweather", "Dequavious St. Germaine"], answer: 0 },
