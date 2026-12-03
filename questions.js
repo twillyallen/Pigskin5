@@ -396,7 +396,7 @@ export const CALENDAR = {
     event: "",
     questions: [
     { question: "Which of these was an ACTUAL NFL player?", choices: ["DJ Glaze", "Zackson Thundergood", "Zecharion Fairweather", "Dequavious St. Germaine"], answer: 0 },
-    { live: true, question: "Which running back has the most receiving TDs?", choices: [] },
+    { live: true, question: "Which running back has the most receiving TDs?", choices: ["Alvin Kamara", "Rhamondre Stevenson", "Javonte Williams", "Christian McCaffrey"], answer: 3 },
     { question: "True or False: The Miami Dolphins play their home games at Raymond James Stadium.", choices: ["True", "False"], answer: 1 },
     { question: "OVER or UNDER: The Panthers have O/U 1.5 Super Bowl appearances all-time.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "Which team did the Ravens defeat in Super Bowl XLVII?", choices: ["Patriots", "Chiefs", "Buccaneers", "49ers"], answer: 3 },
