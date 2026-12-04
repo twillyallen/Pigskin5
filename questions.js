@@ -392,7 +392,7 @@ export const CALENDAR = {
     { question: "Which team did the Ravens defeat in Super Bowl XLVII?", choices: ["Patriots", "Chiefs", "Buccaneers", "49ers"], answer: 3 },
     ],
   },
-    "2026-12-05": { //Saturday
+    "2026-12-04": { //Friday
     event: "",
     questions: [
     { question: "True or False: Joe Montana has won 5 Super Bowls.", choices: ["True", "False"], answer: 1 },
@@ -402,7 +402,7 @@ export const CALENDAR = {
     { question: "Who is the NFL's all-time career sacks leader?", choices: ["Reggie White", "Bruce Smith", "Kevin Greene", "Julius Peppers"], answer: 1 },
     ],
   },
-    "2026-12-06": { //Sunday
+    "2026-12-05": { //Saturday
     event: "",
     questions: [
     { question: "Which player caught the “Immaculate Reception”?", choices: ["Rocky Bleier", "John Stallworth", "Lynn Swann", "Franco Harris"], answer: 3 },
