@@ -412,14 +412,24 @@ export const CALENDAR = {
     { question: "Which NFL team plays their home games at Caesars Superdome?", choices: ["New Orleans Saints", "Buffalo Bills", "Washington Commanders", "Detroit Lions"], answer: 0 },
     ],
   },
-    "2026-12-07": { //Monday
-    event: "MNF",
+    "2026-12-06": { //Sunday
+    event: "",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "Who is the NFL's all-time career leader in passing touchdowns?", choices: ["Brett Favre", "Tom Brady", "Drew Brees", "Peyton Manning"], answer: 1 },
+    { question: "True or False: The Saints existed for more than 30 seasons before winning their first playoff game.", choices: ["True", "False"], answer: 0 },
+    { question: "What defensive player recorded the famous “pick-two” in 2016?", choices: ["Derwin James", "Troy Polamalu", "Brian Dawkins", "Eric Berry"], answer: 3 },
+    { question: "Guess the Career QB:\n- 14,458 Pass Yards\n- 65 Pass TDs\n- 71 INTs\n- 74.9 Passer Rating", choices: ["David Garrard", "Josh McCown", "Byron Leftwich", "David Carr"], answer: 3 },
+    { live: true, question: "OVER or UNDER: Will Reichard has O/U 19.5 field goals made.", choices: ["OVER", "UNDER"], answer: 0 },
+    ],
+  },
+    "2026-12-07": { //Monday
+    event: "CowboysSeahawksMNF",
+    questions: [
+    { question: "Which Seahawk told Cowboys HC Jason Garrett\n\"If y'all have a chance, come get me.\"\nfollowing their 2017 matchup?", choices: ["Marshawn Lynch", "Earl Thomas", "Doug Baldwin", "Richard Sherman"], answer: 1 },
+    { question: "Which Cowboys QB famously botched a field goal snap against Seattle in the 2006 playoffs?", choices: ["Tony Romo", "Dak Prescott", "Drew Bledsoe", "L.P. Ladoucer"], answer: 0 },
+    { question: "In 2000, Dallas traded TWO first-round picks to Seattle for which WR?", choices: ["Steve Largent", "Darrell Jackson", "Koren Robinson", "Joey Galloway"], answer: 3 },
+    { question: "Which team leads the all-time series between Dallas and Seattle entering their 2026 MNF matchup?", choices: ["Seahawks", "Cowboys", "Tied"], answer: 1 },
+    { question: "Which future NFL MVP did Seattle draft with a pick acquired from Dallas in the Joey Galloway trade?", choices: ["LaDainian Tomlinson", "Steve McNair", "Shaun Alexander", "Cam Newton"], answer: 2 },
     ],
   },
     "2026-12-08": { //Tuesday
