@@ -438,7 +438,7 @@ export const CALENDAR = {
     { question: "OVER or UNDER: Chuba Hubbard has O/U 4,100 Career Rushing Yards.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "Which QB has more Career Passing TDs?", choices: ["Aaron Rodgers", "Drew Brees", "Matthew Stafford", "Philip Rivers"], answer: 1 },
     { question: "Which franchise originally drafted Russell Wilson?", choices: ["Seahawks", "Giants", "Steelers", "Raiders"], answer: 0 },
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE total tackles.", choices: [] },
+    { live: true, question: "OVER or UNDER: Fred Warner has O/U 96.5 total tackles.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "Guess the Career RB:\n- 2,370 Rush Yards\n- 18 Rush TDs\n- 4.5 Yards per Carry\n- 23 Total TDs", choices: ["Chris Carson", "Jeff Wilson", "Tyler Allgeier", "Kareem Hunt"], answer: 1 },
     ],
   },
