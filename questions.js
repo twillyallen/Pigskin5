@@ -453,13 +453,13 @@ export const CALENDAR = {
     ],
   },
     "2026-12-10": { //Thursday
-    event: "TNF",
+    event: "VikingsPatriotsTNF",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "In 1994, Drew Bledsoe set a then-NFL record for single-game passing attempts in an overtime comeback victory against Minnesota. How many passes did he attempt?", choices: ["58", "62", "66", "70"], answer: 3 },
+    { question: "True or False:\nVikings QB Kirk Cousins has already beat the Patriots on a different team this season.", choices: ["True", "False"], answer: 1 },
+    { question: "Vikings head coach Kevin O'Connell was drafted by the New England Patriots in 2008. What position did he play?", choices: ["Quarterback", "Running Back", "Wide Receiver", "Cornerback"], answer: 0 },
+    { question: "In 2007, Randy Moss helped the Patriots break the NFL's single-season scoring record. He previously helped break that same record with which team?", choices: ["Oakland Raiders", "San Fransisco 49ers", "Minnesota Vikings", "Seattle Seahawks"], answer: 2 },
+    { question: "Which QB has started games for both the Vikings and the Patriots?", choices: ["Brian Hoyer", "Ryan Mallett", "Christian Ponder", "Matt Cassell"], answer: 3 },
     ],
   },
     "2026-12-11": { //Friday
