@@ -382,7 +382,12 @@
           Daily NFL trivia — 5 questions, 15 seconds, prove you know ball.
         </p>
 
-        <button id="startBtn" class="btn">START</button>
+        <!-- MAINTENANCE MODE: remove the "hidden" class + disabled attr and delete the notice below to re-enable play -->
+        <button id="startBtn" class="btn hidden" disabled>START</button>
+        <div id="maintenanceNotice" role="status" style="margin:18px auto;padding:16px 22px;max-width:360px;border:2px solid rgba(255,255,255,0.35);border-radius:12px;background:rgba(0,0,0,0.35);color:#fff;font-weight:800;font-size:1.15rem;letter-spacing:0.03em;text-align:center;">
+          🛠️ Under Maintenance!<br>
+          <span style="font-weight:600;font-size:0.95rem;opacity:0.85;">New update dropping soon. Check back shortly!</span>
+        </div>
 
         <!-- Start Screen Personal Stats Scorecard -->
         <div id="startScorecard" class="start-scorecard hidden">
