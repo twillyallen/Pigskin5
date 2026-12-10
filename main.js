@@ -31,6 +31,14 @@ const KEY_RESULT_PREFIX  = "ft5_result_";
 const KEY_LEADERBOARD    = "ps5_leaderboard_v1";
 const KEY_LB_SUBMIT_PREFIX = "ps5_leaderboard_submit_";
 const KEY_RESET_ACK_PREFIX = "ft5_reset_ack_";
+const KEY_GLOBAL_RESET_ACK_PREFIX = "ft5_global_reset_ack_";
+
+// Site-wide day resets: wipes every device's "already played" flags for that date
+// once (signed-in AND guest). Bump the id to reset the same day again.
+// Pair with the SQL in supabase/reset_day.sql to clear the server rows.
+const GLOBAL_RESETS = {
+  "2026-12-10": "1",
+};
 
 // SessionStorage keys for mid-quiz state (cleared on tab/browser close)
 const KEY_SESSION_DATE        = "ps5_session_date";
@@ -1559,6 +1567,20 @@ async function showStartScreen() {
   // Load DB streak before any rendering so all paths get the correct cross-device value
   const user = await getCurrentUser();
   if (user) await refreshStreakCache();
+
+  // Site-wide day reset (see GLOBAL_RESETS)
+  const globalResetId = GLOBAL_RESETS[runDate];
+  const globalAckKey = KEY_GLOBAL_RESET_ACK_PREFIX + runDate;
+  if (globalResetId && localStorage.getItem(globalAckKey) !== globalResetId) {
+    localStorage.removeItem(KEY_ATTEMPT_PREFIX + runDate);
+    localStorage.removeItem(KEY_RESULT_PREFIX + runDate);
+    localStorage.removeItem(KEY_LB_SUBMIT_PREFIX + runDate);
+    const lbStore = loadLeaderboardStore();
+    if (lbStore[runDate]) { delete lbStore[runDate]; saveLeaderboardStore(lbStore); }
+    clearSessionState();
+    startBtn?.removeAttribute("style"); // undo the inline "See Results" restyle
+    localStorage.setItem(globalAckKey, globalResetId);
+  }
 
   // Admin-granted reset: wipe this device's "already played" flags once per reset
   if (user) {
