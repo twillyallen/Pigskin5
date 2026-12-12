@@ -486,7 +486,7 @@ export const CALENDAR = {
     event: "",
     questions: [
     { question: "OVER or UNDER: Bijan Robinson has O/U 40 Career Rushing TDs.", choices: ["OVER", "UNDER"], answer: 1 },
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE interceptions thrown.", choices: [] },
+    { live: true, question: "OVER or UNDER: Josh Allen has O/U 14.5 interceptions thrown.", choices: ["OVER", "UNDER"], answer: 1 },
     { question: "Guess the Career QB:\n- 31,304 Pass Yards\n- 174 Pass TDs\n- 119 INTs\n- 82.8 Passer Rating", choices: ["Steve McNair", "Jason Campbell", "Drew Bledsoe", "Trent Green"], answer: 0 },
     { question: "Which QB was drafted #1 overall in 2007?", choices: ["Brady Quinn", "Matthew Stafford", "JaMarcus Russell", "Kevin Kolb"], answer: 2 },
     { question: "True or False: The Browns have appeared in a Super Bowl.", choices: ["True", "False"], answer: 1 },
