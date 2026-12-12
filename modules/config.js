@@ -70,6 +70,8 @@ export const EVENT_LOGOS = {
     "RodgersMcCarthy": "logos/RodgersMcCarthy.png",
     "CowboysSeahawksMNF": "logos/CowboysSeahawksMNF.png",
     "VikingsPatriotsTNF": "logos/VikingsPatriotsTNF.png",
+    "SteelersJaguarsMNF": "logos/SteelersJaguarsMNF.png",
+    "Chargers49ersTNF": "logos/Chargers49ersTNF.png",
 
 };
 

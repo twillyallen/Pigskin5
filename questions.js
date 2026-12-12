@@ -492,6 +492,186 @@ export const CALENDAR = {
     { question: "True or False: The Browns have appeared in a Super Bowl.", choices: ["True", "False"], answer: 1 },
     ],
   },
+    "2026-12-14": { //Monday
+    event: "SteelersJaguarsMNF",
+    questions: [
+    { question: "Before the NFL's 2002 realignment, the Jaguars and Steelers were divisional rivals in which division?", choices: ["AFC North", "NFC Central", "AFC East", "AFC Central"], answer: 3 },
+    { question: "The Jaguars played their first Monday Night Football game in franchise history in 1997 against which opponent?", choices: ["Carolina Panthers", "Pittsburgh Steelers", "Tennessee Oilers", "Denver Broncos"], answer: 1 },
+    { question: "In an October 2017 loss to Jacksonville, Ben Roethlisberger set a career high by throwing how many interceptions?", choices: ["3", "4", "5", "6"], answer: 2 },
+    { question: "Which Jaguars running back torched the Steelers for 234 rushing yards and four total touchdowns in a single game in 2000?", choices: ["Fred Taylor", "James Stewart", "Maurice Jones-Drew", "Shaun Alexander"], answer: 0 },
+    { question: "In 2018, the Steelers overcame a 16-0 deficit against Jacksonville. Which player scored the game-winning rushing touchdown with five seconds remaining?", choices: ["James Connor", "Le'Veon Bell", "Antonio Brown", "Ben Roethlisberger"], answer: 3 },
+    ],
+  },
+    "2026-12-15": { //Tuesday
+    event: "",
+    questions: [
+    { question: "True or False: 1966 was the Dolphins' first season.", choices: ["True", "False"], answer: 0 },
+    { question: "Which team did the Steelers defeat in Super Bowl X?", choices: ["Cowboys", "Titans", "Rams", "Ravens"], answer: 0 },
+    { live: true, question: "What is the Bills' record?", choices: [] },
+    { question: "Who had more receiving yards: Julio Jones (2015) or Calvin Johnson (2011)?", choices: ["Julio Jones (2015)", "Calvin Johnson (2011)"], answer: 0 },
+    { question: "OVER or UNDER: Mike Alstott has O/U 30 Career Rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
+    ],
+  },
+    "2026-12-16": { //Wednesday
+    event: "",
+    questions: [
+    { question: "Who is the New York Giants' all-time leader in passing yards?", choices: ["Phil Simms", "Kerry Collins", "Charlie Conerly", "Eli Manning"], answer: 3 },
+    { question: "Who won Comeback Player of the Year in 2023?", choices: ["Joe Flacco", "Baker Mayfield", "Jalen Hurts", "C.J. Stroud"], answer: 0 },
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["Traequan Picklesworth", "La'Quarine McNeail", "Jaiveon Whistleblower", "Russ Yeast"], answer: 3 },
+    { question: "Which receiver caught Joe Montana’s game-winning touchdown in “The Catch”?", choices: ["Dwight Clark", "Earl Cooper", "Ricky Patton", "Mike Wilson"], answer: 0 },
+    { question: "OVER or UNDER: Donald Driver has O/U 50 Career Receiving TDs.", choices: ["OVER", "UNDER"], answer: 0 },
+    ],
+  },
+    "2026-12-17": { //Thursday
+    event: "Chargers49ersTNF",
+    questions: [
+    { question: "Jim Harbaugh led the 49ers to how many consecutive NFC Championship Games?", choices: ["N/A", "2", "3", "4"], answer: 2 },
+    { question: "How many TD Passes did Steve Young throw vs the Chargers in Super Bowl XXIX", choices: ["3", "4", "5", "6"], answer: 3 },
+    { question: "Despite losing Super Bowl XXIX, the Chargers made NFL history by becoming the first team to successfully accomplish what in a Super Bowl?", choices: ["Recover an onside kick", "Return a kickoff for a TD", "Score a Defensive Safety", "Convert a two-point conversion"], answer: 3 },
+    { question: "Before taking the 49ers head coaching job in 2011, Jim Harbaugh coached which future first-overall NFL draft pick at Stanford?", choices: ["Sam Bradford", "Andrew Luck", "Matt Ryan", "Matthew Stafford"], answer: 1 },
+    { question: "Including their Super Bowl meeting, what is the all-time series record between the Chargers and 49ers entering their 2026 matchup?", choices: ["49ers lead 12-4", "49ers lead 10-6", "Tied 8-8", "Chargers lead 9-7"], answer: 2 },
+    ],
+  },
+    "2026-12-18": { //Friday
+    event: "",
+    questions: [
+    { question: "OVER or UNDER: Miles Sanders has O/U 4,700 Career Rushing Yards.", choices: ["OVER", "UNDER"], answer: 1 },
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["Stoney Case", "Quantrell Willowbrook", "Lil'Jordan Gaultin", "D'Markus Martin III"], answer: 0 },
+    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing TDs.", choices: [] },
+    { question: "True or False: The Tennessee Titans play their home games at Mercedes-Benz Stadium.", choices: ["True", "False"], answer: 1 },
+    { question: "How many Super Bowls have the Indianapolis Colts won?", choices: ["2", "4", "0", "6"], answer: 0 },
+    ],
+  },
+    "2026-12-19": { //Saturday
+    event: "",
+    questions: [
+    { question: "Which receiver was stopped one yard short of the end zone in \"The Tackle\" to end Super Bowl XXXIV?", choices: ["Isaac Bruce", "Frank Wycheck", "Derrick Mason", "Kevin Dyson"], answer: 3 },
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["La'Dain Beauregard-Jones", "Quantrell Fairweather", "Devontarius Willowbrook", "Tashard Choice"], answer: 3 },
+    { question: "Guess the Career TE:\n- 8,683 Rec. Yards\n- 60 Rec. TDs\n- 742 Receptions", choices: ["Mike Gesicki", "Jordan Reed", "Greg Olsen", "Sam LaPorta"], answer: 2 },
+    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing yards.", choices: [] },
+    { question: "OVER or UNDER: The Dolphins have O/U 1.5 Super Bowl victories all-time.", choices: ["OVER", "UNDER"], answer: 0 },
+    ],
+  },
+    "2026-12-20": { //Sunday
+    event: "",
+    questions: [
+    { question: "Guess the Career QB:\n- 89,216 Pass Yards\n- 649 Pass TDs\n- 212 INTs\n- 97.2 Passer Rating", choices: ["Tom Brady", "Drew Brees", "Peyton Manning", "Ben Roethlisberger"], answer: 0 },
+    { question: "Who won Offensive Player of the Year in 2001?", choices: ["Kurt Warner", "Priest Holmes", "Ahman Green", "Marshall Faulk"], answer: 3 },
+    { question: "What year was the Cowboys' first season?", choices: ["1958", "1963", "1967", "1960"], answer: 3 },
+    { question: "Guess the Career WR:\n- 11,060 Rec. Yards\n- 67 Rec. TDs\n- 766 Receptions", choices: ["Chad Johnson", "James Jones", "Jabar Gaffney", "Ashley Lelie"], answer: 0 },
+    { question: "Which Quarterback famously guaranteed a Super Bowl win, and won?", choices: ["Ken Stabler", "Bobby Layne", "Joe Namath", "Roger Staubach"], answer: 2 },
+    ],
+  },
+    "2026-12-21": { //Monday
+    event: "MNF",
+    questions: [
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    ],
+  },
+    "2026-12-22": { //Tuesday
+    event: "",
+    questions: [
+    { question: "OVER or UNDER: The Raiders have O/U 1.5 Super Bowl victories all-time.", choices: ["OVER", "UNDER"], answer: 0 },
+    { question: "Which WR has more Career Receiving Yards?", choices: ["Julio Jones", "Reggie Wayne", "Andre Johnson", "Anquan Boldin"], answer: 1 },
+    { question: "How many rushing yards did Eric Dickerson record in their record-setting 1984 season?", choices: ["1,965", "2,285", "2,264", "2,105"], answer: 3 },
+    { question: "Which wide receiver was famous for his one-handed catch on Sunday Night Football in 2014?", choices: ["Antonio Brown", "Odell Beckham Jr", "Mike Evans", "Julio Jones"], answer: 1 },
+    { question: "How many Super Bowls have the Seattle Seahawks won?", choices: ["1", "3", "2", "0"], answer: 2 },
+    ],
+  },
+    "2026-12-23": { //Wednesday
+    event: "",
+    questions: [
+    { question: "What year did the Cardinals relocate to Arizona?", choices: ["1990", "1988", "1992", "1994"], answer: 1 },
+    { question: "Which RB has more Career Rushing TDs?", choices: ["Barry Sanders", "Walter Payton", "Shaun Alexander", "Eric Dickerson"], answer: 1 },
+    { question: "Guess the Career WR:\n- 4,928 Rec. Yards\n- 31 Rec. TDs\n- 370 Receptions", choices: ["Randall Cobb", "Jaxon Smith-Njigba", "Jeremy Kerley", "Josh Gordon"], answer: 1 },
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["Traequan Picklesworth", "Bresharius Henrich", "Wonderful Monds", "Davoin Shower-Handel"], answer: 2 },
+    { question: "In what season did the \"Butt Fumble\" occur?", choices: ["2011", "2009", "2012", "2015"], answer: 2 },
+    ],
+  },
+    "2026-12-24": { //Thursday
+    event: "TNF",
+    questions: [
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    ],
+  },
+    "2026-12-25": { //Friday
+    event: "Christmas",
+    questions: [
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    ],
+  },
+    "2026-12-26": { //Saturday
+    event: "",
+    questions: [
+    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE passing yards.", choices: [] },
+    { question: "True or False: The Detroit Lions play their home games at MetLife Stadium.", choices: ["True", "False"], answer: 1 },
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["Ziggy Ansah", "Ja'Quan Johnson", "Desharious Van Der Berg", "Devontarius Henrich"], answer: 0 },
+    { question: "What overall pick number was Russell Wilson drafted at?", choices: ["66", "80", "88", "75"], answer: 3 },
+    { question: "Which TE has more Career Receiving Yards?", choices: ["Rob Gronkowski", "Jason Witten", "Greg Olsen", "Tony Gonzalez"], answer: 3 },
+    ],
+  },
+    "2026-12-27": { //Sunday
+    event: "",
+    questions: [
+    { question: "OVER or UNDER: Isaiah Crowell has O/U 20 Career Rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
+    { question: "What year did the Lions last win an NFL Championship before the Super Bowl era?", choices: ["1957", "1965", "1932", "1962"], answer: 0 },
+    { live: true, question: "How many rushing yards does Kenneth Walker III have?", choices: [] },
+    { question: "What division do the Kansas City Chiefs play in?", choices: ["NFC North", "AFC West", "AFC East", "AFC South"], answer: 1 },
+    { question: "Who won Super Bowl XLVI?", choices: ["Giants", "Bills", "Eagles", "49ers"], answer: 0 },
+    ],
+  },
+    "2026-12-28": { //Monday
+    event: "MNF",
+    questions: [
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    ],
+  },
+    "2026-12-29": { //Tuesday
+    event: "",
+    questions: [
+    { question: "True or False: The Pittsburgh Steelers were originally called the Pittsburgh Pirates.", choices: ["True", "False"], answer: 0 },
+    { question: "How many points scored did LaDainian Tomlinson record in their record-setting 2006 season?", choices: ["186", "173", "175", "204"], answer: 0 },
+    { question: "Guess the Career RB:\n- 4.4 Yards per Carry\n- 5,502 Rush Yards\n- 7,866 Yards from Scrimmage\n- 49 Rush TDs", choices: ["Dion Lewis", "Reggie Bush", "David Johnson", "D'Andre Swift"], answer: 3 },
+    { question: "OVER or UNDER: Reggie Bush has O/U 70 Career Total TDs.", choices: ["OVER", "UNDER"], answer: 1 },
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["Devontarius Stormbreaker", "D'Markus Martin III", "Treshon Feathers", "J.J. Jansen"], answer: 3 },
+    ],
+  },
+    "2026-12-30": { //Wednesday
+    event: "",
+    questions: [
+    { question: "Which of these was an ACTUAL NFL player?", choices: ["Hingle McCringleberry", "Fair Hooker", "Treshon Beauregard-Jones", "Jakorious Johnson"], answer: 1 },
+    { question: "Which NFL team plays their home games at Northwest Stadium?", choices: ["Tennessee Titans", "Cincinnati Bengals", "Jacksonville Jaguars", "Washington Commanders"], answer: 3 },
+    { question: "Which coach said the famous quote \"They are who we thought they were!\"?", choices: ["Matt LaFleur", "John Madden", "Bill Belichick", "Dennis Green"], answer: 3 },
+    { live: true, question: "Who leads the NFL in total tackles?", choices: [] },
+    { question: "Who had more rushing yards: Edgerrin James (1999) or Adrian Peterson (2015)?", choices: ["Edgerrin James (1999)", "Adrian Peterson (2015)"], answer: 0 },
+    ],
+  },
+    "2026-12-31": { //Thursday
+    event: "TNF",
+    questions: [
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "", choices: ["", "", "", ""], answer: 0 },
+    ],
+  },
 
 
 };

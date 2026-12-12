@@ -1544,7 +1544,7 @@ FRANCHISES = {
     "New England Patriots": {
         "founded": 1960,
         "super_bowls_won": 6,
-        "super_bowl_losses": 5,
+        "super_bowl_losses": 6,
         "all_time_pass_leader": "Tom Brady",
         "all_time_rush_leader": "Sam Cunningham",
         "all_time_rec_leader": "Stanley Morgan",
@@ -1658,7 +1658,8 @@ FRANCHISES = {
     },
     "Seattle Seahawks": {
         "founded": 1976,
-        "super_bowls_won": 1,
+        "super_bowls_won": 2,
+        "super_bowl_losses": 2,
         "all_time_pass_leader": "Russell Wilson",
         "all_time_rush_leader": "Shaun Alexander",
         "all_time_rec_leader": "Steve Largent",
@@ -2220,6 +2221,7 @@ SUPER_BOWLS = {
     "LVII": {"year": 2022, "winner": "Chiefs", "loser": "Eagles", "score": "38-35"},
     "LVIII": {"year": 2023, "winner": "Chiefs", "loser": "49ers", "score": "25-22 OT"},
     "LIX": {"year": 2024, "winner": "Eagles", "loser": "Chiefs", "score": "40-22"},
+    "LX": {"year": 2025, "winner": "Seahawks", "loser": "Patriots", "score": "29-13"},
 }
 
 
