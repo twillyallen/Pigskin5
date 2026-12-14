@@ -507,7 +507,7 @@ export const CALENDAR = {
     questions: [
     { question: "True or False: 1966 was the Dolphins' first season.", choices: ["True", "False"], answer: 0 },
     { question: "Which team did the Steelers defeat in Super Bowl X?", choices: ["Cowboys", "Titans", "Rams", "Ravens"], answer: 0 },
-    { live: true, question: "What is the Bills' record?", choices: [] },
+    { live: true, question: "What is the Bills' record?", choices: ["9-4", "10-3", "11-2", "12-1"], answer: 2 },
     { question: "Who had more receiving yards: Julio Jones (2015) or Calvin Johnson (2011)?", choices: ["Julio Jones (2015)", "Calvin Johnson (2011)"], answer: 0 },
     { question: "OVER or UNDER: Mike Alstott has O/U 30 Career Rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
     ],
