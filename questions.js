@@ -537,7 +537,7 @@ export const CALENDAR = {
     questions: [
     { question: "OVER or UNDER: Miles Sanders has O/U 4,700 Career Rushing Yards.", choices: ["OVER", "UNDER"], answer: 1 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Stoney Case", "Quantrell Willowbrook", "Lil'Jordan Gaultin", "D'Markus Martin III"], answer: 0 },
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing TDs.", choices: [] },
+    { live: true, question: "OVER or UNDER: Josh Allen has O/U 11.5 rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "True or False: The Tennessee Titans play their home games at Mercedes-Benz Stadium.", choices: ["True", "False"], answer: 1 },
     { question: "How many Super Bowls have the Indianapolis Colts won?", choices: ["2", "4", "0", "6"], answer: 0 },
     ],
