@@ -548,7 +548,7 @@ export const CALENDAR = {
     { question: "Which receiver was stopped one yard short of the end zone in \"The Tackle\" to end Super Bowl XXXIV?", choices: ["Isaac Bruce", "Frank Wycheck", "Derrick Mason", "Kevin Dyson"], answer: 3 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["La'Dain Beauregard-Jones", "Quantrell Fairweather", "Devontarius Willowbrook", "Tashard Choice"], answer: 3 },
     { question: "Guess the Career TE:\n- 8,683 Rec. Yards\n- 60 Rec. TDs\n- 742 Receptions", choices: ["Mike Gesicki", "Jordan Reed", "Greg Olsen", "Sam LaPorta"], answer: 2 },
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing yards.", choices: [] },
+    { live: true, question: "OVER or UNDER: Bucky Irving has O/U 986.5 rushing yards.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "OVER or UNDER: The Dolphins have O/U 1.5 Super Bowl victories all-time.", choices: ["OVER", "UNDER"], answer: 0 },
     ],
   },
