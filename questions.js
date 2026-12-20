@@ -507,7 +507,7 @@ export const CALENDAR = {
     questions: [
     { question: "True or False: 1966 was the Dolphins' first season.", choices: ["True", "False"], answer: 0 },
     { question: "Which team did the Steelers defeat in Super Bowl X?", choices: ["Cowboys", "Titans", "Rams", "Ravens"], answer: 0 },
-    { live: true, question: "What is the Bills' record?", choices: [] },
+    { live: true, question: "What is the Bills' record?", choices: ["9-4", "10-3", "11-2", "12-1"], answer: 2 },
     { question: "Who had more receiving yards: Julio Jones (2015) or Calvin Johnson (2011)?", choices: ["Julio Jones (2015)", "Calvin Johnson (2011)"], answer: 0 },
     { question: "OVER or UNDER: Mike Alstott has O/U 30 Career Rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
     ],
@@ -537,7 +537,7 @@ export const CALENDAR = {
     questions: [
     { question: "OVER or UNDER: Miles Sanders has O/U 4,700 Career Rushing Yards.", choices: ["OVER", "UNDER"], answer: 1 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Stoney Case", "Quantrell Willowbrook", "Lil'Jordan Gaultin", "D'Markus Martin III"], answer: 0 },
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing TDs.", choices: [] },
+    { live: true, question: "OVER or UNDER: Josh Allen has O/U 11.5 rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "True or False: The Tennessee Titans play their home games at Mercedes-Benz Stadium.", choices: ["True", "False"], answer: 1 },
     { question: "How many Super Bowls have the Indianapolis Colts won?", choices: ["2", "4", "0", "6"], answer: 0 },
     ],
@@ -548,7 +548,7 @@ export const CALENDAR = {
     { question: "Which receiver was stopped one yard short of the end zone in \"The Tackle\" to end Super Bowl XXXIV?", choices: ["Isaac Bruce", "Frank Wycheck", "Derrick Mason", "Kevin Dyson"], answer: 3 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["La'Dain Beauregard-Jones", "Quantrell Fairweather", "Devontarius Willowbrook", "Tashard Choice"], answer: 3 },
     { question: "Guess the Career TE:\n- 8,683 Rec. Yards\n- 60 Rec. TDs\n- 742 Receptions", choices: ["Mike Gesicki", "Jordan Reed", "Greg Olsen", "Sam LaPorta"], answer: 2 },
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing yards.", choices: [] },
+    { live: true, question: "OVER or UNDER: Bucky Irving has O/U 986.5 rushing yards.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "OVER or UNDER: The Dolphins have O/U 1.5 Super Bowl victories all-time.", choices: ["OVER", "UNDER"], answer: 0 },
     ],
   },
