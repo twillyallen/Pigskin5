@@ -563,13 +563,13 @@ export const CALENDAR = {
     ],
   },
     "2026-12-21": { //Monday
-    event: "MNF",
+    event: "PatriotsChiefsMNF",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "What was the original City and Name of the Kansas City Chiefs?", choices: ["Kansas City Indians", "New England Chiefs", "Dallas Texans", "St Louis Chiefs"], answer: 2 },
+    { question: "From the 2016 through 2024 seasons, which franchise was the only team other than the Patriots or Chiefs to win the AFC Championship?", choices: ["Denver Broncos", "Pittsburgh Steelers", "Cincinnati Bengals", "Buffalo Bills"], answer: 2 },
+    { question: "Which offensive lineman won two Super Bowls with the Patriots and another two with the Chiefs?", choices: ["Shaq Mason", "Joe Thuney", "David Andrews", "Creed Humphrey"], answer: 1 },
+    { question: "Which franchise has more Super Bowl losses?", choices: ["Patriots", "Chiefs"], answer: 0 },
+    { question: "Which TWO franchises have Super Bowls victories over the Chiefs AND the Patriots?", choices: ["49ers and Redskins", "Seahawks and Giants", "Packers and Eagles", "Bears and 49ers"], answer: 2 },
     ],
   },
     "2026-12-22": { //Tuesday
