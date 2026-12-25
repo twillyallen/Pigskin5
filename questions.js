@@ -615,7 +615,7 @@ export const CALENDAR = {
     "2026-12-26": { //Saturday
     event: "",
     questions: [
-    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE passing yards.", choices: [] },
+    { live: true, question: "OVER or UNDER: Jordan Love has O/U 2,966.5 passing yards.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "True or False: The Detroit Lions play their home games at MetLife Stadium.", choices: ["True", "False"], answer: 1 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Ziggy Ansah", "Ja'Quan Johnson", "Desharious Van Der Berg", "Devontarius Henrich"], answer: 0 },
     { question: "What overall pick number was Russell Wilson drafted at?", choices: ["66", "80", "88", "75"], answer: 3 },
