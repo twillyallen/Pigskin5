@@ -25,7 +25,7 @@ const _BASE = [
   { question: "Who holds the NFL record for most career passing touchdowns?", choices: ["Peyton Manning", "Brett Favre", "Drew Brees", "Tom Brady"], answer: 3 },
   { question: "Who holds the NFL record for most career rushing yards?", choices: ["Barry Sanders", "Emmitt Smith", "Adrian Peterson", "Walter Payton"], answer: 1 },
   { question: "Who holds the NFL record for most career receiving yards?", choices: ["Jerry Rice", "Randy Moss", "Larry Fitzgerald", "Terrell Owens"], answer: 0 },
-  { question: "Who holds the NFL record for most career receptions?", choices: ["Tony Gonzalez", "Jerry Rice", "Larry Fitzgerald", "Jason Witten"], answer: 2 },
+  { question: "Who holds the NFL record for most career receptions?", choices: ["Tony Gonzalez", "Jerry Rice", "Larry Fitzgerald", "Jason Witten"], answer: 1 },
   { question: "Who holds the NFL record for most career receiving touchdowns?", choices: ["Randy Moss", "Terrell Owens", "Jerry Rice", "Tony Gonzalez"], answer: 2 },
   { question: "Who holds the NFL single-season record for most rushing yards?", choices: ["Barry Sanders", "Eric Dickerson", "Adrian Peterson", "Jamal Lewis"], answer: 1 },
   { question: "Who holds the NFL single-season record for most receiving touchdowns?", choices: ["Jerry Rice", "Randy Moss", "Sterling Sharpe", "Cris Carter"], answer: 1 },
