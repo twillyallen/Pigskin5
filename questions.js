@@ -627,7 +627,7 @@ export const CALENDAR = {
     questions: [
     { question: "OVER or UNDER: Isaiah Crowell has O/U 20 Career Rushing TDs.", choices: ["OVER", "UNDER"], answer: 0 },
     { question: "What year did the Lions last win an NFL Championship before the Super Bowl era?", choices: ["1957", "1965", "1932", "1962"], answer: 0 },
-    { live: true, question: "How many rushing yards does Kenneth Walker III have?", choices: [] },
+    { live: true, question: "How many rushing yards does Kenneth Walker III have?", choices: ["894", "1,314", "1,104", "1,244"], answer: 2 },
     { question: "What division do the Kansas City Chiefs play in?", choices: ["NFC North", "AFC West", "AFC East", "AFC South"], answer: 1 },
     { question: "Who won Super Bowl XLVI?", choices: ["Giants", "Bills", "Eagles", "49ers"], answer: 0 },
     ],
