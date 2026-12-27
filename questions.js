@@ -633,13 +633,13 @@ export const CALENDAR = {
     ],
   },
     "2026-12-28": { //Monday
-    event: "MNF",
+    event: "LionsGiantsMNF",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "The Lions and Giants played in the last scoreless tie in NFL history. In what year did it occur?", choices: ["2014", "1993", "1943", "1897"], answer: 2 },
+    { question: "Which quarterback caught a 33-yard touchdown pass when the Lions and Giants met in 2025?", choices: ["Jared Goff", "Russell Wilson", "Jameis Winston", "Jaxson Dart"], answer: 2 },
+    { question: "Lions head coach Dan Campbell was drafted by the Giants in 1999. What position did he play?", choices: ["Wide Receiver", "Outside Linebacker", "Defensive Tackle", "Tight End"], answer: 3 },
+    { question: "How many rushing yards did Jahmyr Gibbs record against the Giants in 2025?", choices: ["119", "169", "204", "219"], answer: 3 },
+    { question: "Which legendary NFL head coach served as an assistant coach for both the Lions and Giants?", choices: ["Vince Lombardi", "Bill Belichick", "Bill Parcells", "Tom Coughlin"], answer: 1 },
     ],
   },
     "2026-12-29": { //Tuesday
