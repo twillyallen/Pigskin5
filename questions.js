@@ -658,7 +658,7 @@ export const CALENDAR = {
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Hingle McCringleberry", "Fair Hooker", "Treshon Beauregard-Jones", "Jakorious Johnson"], answer: 1 },
     { question: "Which NFL team plays their home games at Northwest Stadium?", choices: ["Tennessee Titans", "Cincinnati Bengals", "Jacksonville Jaguars", "Washington Commanders"], answer: 3 },
     { question: "Which coach said the famous quote \"They are who we thought they were!\"?", choices: ["Matt LaFleur", "John Madden", "Bill Belichick", "Dennis Green"], answer: 3 },
-    { live: true, question: "Who leads the NFL in total tackles?", choices: [] },
+    { live: true, question: "Who leads the NFL in total tackles?", choices: ["Ernest Jones", "Nakobe Dean", "Payton Wilson", "Alex Singleton"], answer: 1 },
     { question: "Who had more rushing yards: Edgerrin James (1999) or Adrian Peterson (2015)?", choices: ["Edgerrin James (1999)", "Adrian Peterson (2015)"], answer: 0 },
     ],
   },
