@@ -1757,7 +1757,7 @@ SEASON_LEADERS = {
     },
     2024: {
         "passing_yards": ("Joe Burrow", 4918),
-        "passing_tds": ("Lamar Jackson", 41),
+        "passing_tds": ("Joe Burrow", 43),
         "rushing_yards": ("Saquon Barkley", 2005),
         "rushing_tds": ("Derrick Henry", 16),
         "receiving_yards": ("Ja'Marr Chase", 1708),
