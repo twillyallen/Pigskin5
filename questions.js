@@ -1,7 +1,6 @@
 
 // Exactly 5 questions per date. Each: { question, choices[4], answer(0..3), explanation? }
 export const CALENDAR = {  
-
     "2026-12-25": { //Friday
     event: "Christmas",
     questions: [
@@ -63,18 +62,16 @@ export const CALENDAR = {
     ],
   },
     "2026-12-31": { //Thursday
-    event: "TNF",
+    event: "RavensBengalsTNF",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "Which Bengals defender returned a fumble 98 yards for the game-winning touchdown against Baltimore in the 2022 playoffs?", choices: ["Trey Hendrickson", "Logan Wilson", "Sam Hubbard", "Jessie Bates III"], answer: 2 },
+    { question: "True or False:\nDuring Lamar Jackson's 2019 MVP run, he recorded a perfect passer rating against the Bengals", choices: ["True", "False"], answer: 0 },
+    { question: "How many passing yards did Joe Burrow record against the Ravens in his historic Week 16 performance in 2021?", choices: ["475", "525", "557", "599"], answer: 1 },
+    { question: "Who was selected with the first draft pick in Baltimore Ravens franchise history?", choices: ["Jonathan Ogden", "Ray Lewis", "Ed Reed", "Trent Dilfer"], answer: 0 },
+    { question: "Which former Bengals wide receiver joined the Baltimore Ravens in 2010?", choices: ["Chad 'Ocho Cinco' Johnson", "AJ Green", "TJ Houshmandzadeh", "Chris Henry"], answer: 2 },
     ],
   },
-
-
-    "2027-01-01": { //Friday
+"2027-01-01": { //Friday
     event: "NYE",
     questions: [
     { live: true, question: "What is the 49ers' record?", choices: [] },
@@ -105,13 +102,13 @@ export const CALENDAR = {
     ],
   },
     "2027-01-04": { //Monday
-    event: "MNF",
+    event: "",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { question: "OVER or UNDER: The Packers have O/U 12.5 NFL championships (all-time).", choices: ["OVER", "UNDER"], answer: 0 },
+    { question: "True or False: Troy Aikman has won 3 Super Bowls.", choices: ["True", "False"], answer: 0 },
+    { question: "Which RB has more Career Rushing Yards?", choices: ["Edgerrin James", "Derrick Henry", "Walter Payton", "Frank Gore"], answer: 2 },
+    { question: "Who won Super Bowl LIII?", choices: ["Vikings", "Saints", "Raiders", "Patriots"], answer: 3 },
+    { question: "Guess the Career QB:\n- 25,537 Pass Yards\n- 161 Pass TDs\n- 83 INTs\n- 87.6 Passer Rating", choices: ["Jeff Garcia", "Andrew Luck", "Trevor Lawrence", "Carson Wentz"], answer: 0 },
     ],
   },
     "2027-01-05": { //Tuesday
@@ -148,9 +145,9 @@ export const CALENDAR = {
     event: "",
     questions: [
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Ladel Picklesworth", "Sofia Henrich", "Johnson Goldsworth", "Ovie Mughelli"], answer: 3 },
-    { question: "True or False: The Cardinals are the oldest continuously run professional football franchise in the United States.", choices: ["True", "False"], answer: 0 },
+    { question: "True or False: The Arizona Cardinals were originally called the Chicago Cardinals.", choices: ["True", "False"], answer: 0 },
     { question: "OVER or UNDER: The Steelers have O/U 6.5 Super Bowl victories all-time.", choices: ["OVER", "UNDER"], answer: 1 },
-    { question: "Guess the Career QB:\n- 34,560 Pass Yards\n- 212 Pass TDs\n- 153 INTs\n- 82.4 Passer Rating", choices: ["Matt Hasselbeck", "Jake Delhomme", "Kerry Collins", "Carson Palmer"], answer: 0 },
+    { question: "Guess the Career QB:\n- 28,209 Pass Yards\n- 161 Pass TDs\n- 156 INTs\n- 77.4 Passer Rating", choices: ["Carson Wentz", "Jameis Winston", "Jon Kitna", "Tony Romo"], answer: 2 },
     { question: "What year did the Cardinals relocate to Arizona?", choices: ["1984", "1985", "1988", "1990"], answer: 2 },
     ],
   },
@@ -181,7 +178,7 @@ export const CALENDAR = {
     { question: "What year did the Oilers relocate to Tennessee?", choices: ["2003", "1997", "1992", "1995"], answer: 1 },
     { question: "OVER or UNDER: Josh Jacobs has O/U 85 Career Total TDs.", choices: ["OVER", "UNDER"], answer: 1 },
     { question: "Guess the Career WR:\n- 13,295 Rec. Yards\n- 85 Rec. TDs\n- 1,006 Receptions", choices: ["Ted Ginn", "Robbie Chosen", "DeAndre Hopkins", "Sterling Shepard"], answer: 2 },
-    { question: "Which team did Jerome Bettis begin his NFL career with?", choices: ["Steelers", "Rams", "Colts", "Lions"], answer: 1 },
+    { question: "What overall pick number was Tom Brady drafted at?", choices: ["194", "199", "195", "186"], answer: 1 },
     ],
   },
     "2027-01-12": { //Tuesday
@@ -190,7 +187,7 @@ export const CALENDAR = {
     { question: "Who won Defensive Player of the Year in 2015?", choices: ["Asante Samuel", "J.J. Watt", "Shaun Phillips", "Aaron Schobel"], answer: 1 },
     { question: "Who had more rushing yards: LaDainian Tomlinson (2006) or Shaun Alexander (2005)?", choices: ["LaDainian Tomlinson (2006)", "Shaun Alexander (2005)"], answer: 1 },
     { question: "What year was the 49ers' first season?", choices: ["1953", "1951", "1944", "1946"], answer: 3 },
-    { question: "OVER or UNDER: Marshawn Lynch has O/U 9,500 Career Rushing Yards.", choices: ["OVER", "UNDER"], answer: 0 },
+    { question: "OVER or UNDER: David Montgomery has O/U 6,500 Career Rushing Yards.", choices: ["OVER", "UNDER"], answer: 1 },
     { question: "True or False: The New York Giants play in the NFC East.", choices: ["True", "False"], answer: 0 },
     ],
   },
@@ -241,17 +238,17 @@ export const CALENDAR = {
     { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing yards.", choices: [] },
     { question: "Who is the Atlanta Falcons' all-time leader in receiving yards?", choices: ["Terance Mathis", "Julio Jones", "Alfred Jenkins", "Roddy White"], answer: 1 },
     { question: "Which QB has more Career Passing TDs?", choices: ["Philip Rivers", "Matt Ryan", "Ben Roethlisberger", "Dan Marino"], answer: 0 },
-    { question: "Guess the Career QB:\n- 57,023 Pass Yards\n- 366 Pass TDs\n- 244 INTs\n- 84.1 Passer Rating", choices: ["Eli Manning", "Joe Flacco", "Carson Palmer", "Matt Ryan"], answer: 0 },
+    { question: "Guess the Career QB:\n- 23,676 Pass Yards\n- 136 Pass TDs\n- 91 INTs\n- 84.4 Passer Rating", choices: ["Joe Burrow", "Josh McCown", "Marcus Mariota", "Steve McNair"], answer: 3 },
     ],
   },
     "2027-01-18": { //Monday
-    event: "MNF",
+    event: "",
     questions: [
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
-    { question: "", choices: ["", "", "", ""], answer: 0 },
+    { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE rushing TDs.", choices: [] },
+    { question: "Guess the Career RB:\n- 4,148 Rush Yards\n- 27 Rush TDs\n- 4.3 Yards per Carry\n- 29 Total TDs", choices: ["Donald Brown", "Ryan Grant", "Deuce McAllister", "Trent Richardson"], answer: 1 },
+    { question: "Who led the NFL in Receiving Yards in 2005?", choices: ["Muhsin Muhammad", "Steve Smith", "Torry Holt", "Chad Johnson"], answer: 1 },
+    { question: "Which coach led the Patriots to a Super Bowl victory?", choices: ["Matt LaFleur", "Bill Belichick", "Herm Edwards", "Marv Levy"], answer: 1 },
+    { question: "OVER or UNDER: The Falcons have O/U 2.5 Super Bowl appearances all-time.", choices: ["OVER", "UNDER"], answer: 1 },
     ],
   },
     "2027-01-19": { //Tuesday
@@ -290,7 +287,7 @@ export const CALENDAR = {
     { live: true, question: "OVER or UNDER: PLAYER NAME has O/U LINE receiving TDs.", choices: [] },
     { question: "How many career total touchdowns does Jerry Rice have (NFL all-time record)?", choices: ["208", "191", "222", "197"], answer: 0 },
     { question: "True or False: Steve Young made his first NFL starts for the Buccaneers.", choices: ["True", "False"], answer: 0 },
-    { question: "Guess the Career RB:\n- 9,453 Rush Yards\n- 100 Rush TDs\n- 4.3 Yards per Carry\n- 112 Total TDs", choices: ["Shaun Alexander", "Ricky Williams", "Fred Taylor", "Jamal Lewis"], answer: 0 },
+    { question: "Guess the Career RB:\n- 10,458 Yards from Scrimmage\n- 82 Rush TDs\n- 11,241 Rush Yards\n- 74 Total TDs", choices: ["Brandon Jacobs", "Corey Dillon", "Ray Rice", "Shawn Bryson"], answer: 1 },
     { question: "Who is the Cincinnati Bengals' all-time leader in passing yards?", choices: ["Ken Anderson", "Carson Palmer", "Boomer Esiason", "Andy Dalton"], answer: 0 },
     ],
   },
@@ -301,14 +298,14 @@ export const CALENDAR = {
     { question: "Which WR has more Career Receiving TDs?", choices: ["DeAndre Hopkins", "Davante Adams", "Terrell Owens", "Larry Fitzgerald"], answer: 2 },
     { live: true, question: "Who leads the NFL in passing TDs?", choices: [] },
     { question: "OVER or UNDER: The Cardinals have O/U 0.5 Super Bowl appearances all-time.", choices: ["OVER", "UNDER"], answer: 0 },
-    { question: "Who is the NFL's all-time career leader in sacks?", choices: ["Reggie White", "Bruce Smith", "Kevin Greene", "Julius Peppers"], answer: 1 },
+    { question: "Who is the NFL's all-time career leader in receiving yards?", choices: ["Tony Gonzalez", "Larry Fitzgerald", "Jerry Rice", "Terrell Owens"], answer: 2 },
     ],
   },
     "2027-01-24": { //Sunday
     event: "",
     questions: [
     { question: "What year did the Rams relocate to Los Angeles?", choices: ["2018", "2016", "2020", "2014"], answer: 1 },
-    { question: "Who holds the NFL record for most receptions in a single season?", choices: ["Marvin Harrison", "Michael Thomas", "Cooper Kupp", "Wes Welker"], answer: 1 },
+    { question: "How many rushing touchdowns did LaDainian Tomlinson record in their record-setting 2006 season?", choices: ["20", "33", "28", "34"], answer: 2 },
     { question: "OVER or UNDER: The Giants have O/U 4.5 Super Bowl victories all-time.", choices: ["OVER", "UNDER"], answer: 1 },
     { question: "Guess the Career RB:\n- 4.5 Yards per Carry\n- 73 Rush TDs\n- 115 Total TDs\n- 8,435 Rush Yards", choices: ["Chris Johnson", "Christian McCaffrey", "Jordan Mason", "Todd Gurley"], answer: 1 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Piggy Henrich", "Zecharion Beauregard-Jones", "La'Quarine Winterbottom", "Amen Ogbongbemiga"], answer: 3 },
@@ -340,7 +337,7 @@ export const CALENDAR = {
     { question: "In what season did the \"Fail Mary\" occur?", choices: ["2015", "2014", "2012", "2009"], answer: 2 },
     { question: "What division do the Minnesota Vikings play in?", choices: ["NFC North", "AFC East", "NFC East", "AFC North"], answer: 0 },
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Brayquan Ashcastle", "Jakorious Johnson", "Peter Goldsworth", "Pisa Tinoisamoa"], answer: 3 },
-    { question: "Who led the NFL in Passing TDs in 2024?", choices: ["Lamar Jackson", "Joe Burrow", "Baker Mayfield", "Jared Goff"], answer: 1 },
+    { question: "Who led the NFL in Passing TDs in 2024?", choices: ["Lamar Jackson", "Patrick Mahomes", "Matthew Stafford", "Tua Tagovailoa"], answer: 0 },
     { question: "True or False: The Giants play their Home Games in the state of New York.", choices: ["True", "False"], answer: 1 },
     ],
   },
@@ -384,6 +381,7 @@ export const CALENDAR = {
     { question: "Which of these was an ACTUAL NFL player?", choices: ["Traequan Quarterstein", "Cartwright Beauregard VII", "Ifeanyi Ohalete", "Devontarius Boonclap"], answer: 2 },
     ],
   },
+
 };
 
 
