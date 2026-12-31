@@ -74,7 +74,7 @@ export const CALENDAR = {
 "2027-01-01": { //Friday
     event: "NYE",
     questions: [
-    { live: true, question: "What is the 49ers' record?", choices: [] },
+    { live: true, question: "What is the 49ers' record?", choices: ["14-1", "13-2", "12-3", "11-4"], answer: 1 },
     { question: "Who is the NFL's all-time career leader in total touchdowns?", choices: ["Emmitt Smith", "Randy Moss", "LaDainian Tomlinson", "Jerry Rice"], answer: 3 },
     { question: "True or False: The Carolina Panthers play their home games at Bank of America Stadium.", choices: ["True", "False"], answer: 0 },
     { question: "Guess the Career QB:\n- 32,942 Pass Yards\n- 165 Pass TDs\n- 141 INTs\n- 81.6 Passer Rating", choices: ["Troy Aikman", "Alex Smith", "Matt Schaub", "Carson Wentz"], answer: 0 },
